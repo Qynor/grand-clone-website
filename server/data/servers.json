@@ -1,0 +1,39 @@
+{
+  "servers": [
+    {
+      "country": "usa",
+      "href": "fivem://connect/rage.gta5grand.com:30120",
+      "number": 1,
+      "flag": "flag-usa",
+      "online": 200
+    },
+    {
+      "country": "usa",
+      "href": "fivem://connect/rage2.gta5grand.com:30120",
+      "number": 2,
+      "flag": "flag-usa",
+      "online": 120
+    },
+    {
+      "country": "usa",
+      "href": "fivem://connect/rage3.gta5grand.com:30120",
+      "number": 3,
+      "flag": "flag-usa",
+      "online": 300
+    },
+    {
+      "country": "germany",
+      "href": "fivem://connect/de.gta5grand.com:30120",
+      "number": 1,
+      "flag": "flag-germany",
+      "online": 40
+    },
+    {
+      "country": "germany",
+      "href": "fivem://connect/de2.gta5grand.com:30120",
+      "number": 2,
+      "flag": "flag-germany",
+      "online": 16
+    }
+  ]
+}

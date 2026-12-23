@@ -1,0 +1,25 @@
+{
+    "navigation": {
+        "HOW_TO_START": "How to start playing?",
+        "FORUM": "FORUM",
+        "TECHNICAL_SUPPORT": "Technical support"
+    },
+    "statistics": {
+        "TOTAL_ONLINE": "Total Online"
+    },
+    "hero": {
+        "TITLE": "GTA 5 International role play servers",
+        "DESCRIPTION": "We have been making regular updates for you for more than ten years",
+        "START_BUTTON": "Start playing"
+    },
+    "about": {
+        "TITLE": "About us"
+    },
+    "gallery": {
+        "ITEM_TITLE": "Grand RP — loud and fun, just look at it!",
+        "SUBTITLE": "HOW TO START FOR 1 MINUTE",
+        "TIME": "in 2 min",
+        "REQUIREMENT_TITLE": "YOU'LL NEED A LICENSED",
+        "REQUIREMENT_GAME": "COPY OF GRAND THEFT AUTO V"
+    }
+}

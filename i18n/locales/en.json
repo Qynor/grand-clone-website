@@ -1,0 +1,41 @@
+{
+    "navigation": {
+        "HOW_TO_START": "How to start playing?",
+        "FORUM": "FORUM",
+        "TECHNICAL_SUPPORT": "Technical support"
+    },
+    "statistics": {
+        "TOTAL_ONLINE": "Total Online"
+    },
+    "hero": {
+        "TITLE": "GTA 5 International role play servers",
+        "DESCRIPTION": "We have been making regular updates for you for more than ten years",
+        "START_BUTTON": "Start playing"
+    },
+    "about": {
+        "TITLE": "About us",
+        "TIME": "in 2 min"
+    },
+    "gallery": {
+        "ITEM_TITLE": "Grand RP — loud and fun, just look at it!",
+        "TIME": "in 2 min"
+    },
+    "howtoplay": {
+        "TITLE": "HOW TO START PLAYING",
+        "SUBTITLE": "HOW TO START FOR 1 MINUTE",
+        "REQUIREMENT_TITLE": "YOU'LL NEED A LICENSED",
+        "REQUIREMENT_GAME": "COPY OF GRAND THEFT AUTO V",
+        "DETAILED": "More Detailed",
+        "FIRST_STEP": "First Step",
+        "SECOND_STEP": "Second Step",
+        "FINAL_STEP": "Final Step"
+    },
+    "enjoy": {
+        "TITLE": "That's all! Enjoy the game!",
+        "TEXT1": "Choose your car after registration",
+        "TEXT2": "on the 3rd level"
+    },
+    "modal": {
+        "INSTALL_TITLE": "Installing Fivem"
+    }
+}

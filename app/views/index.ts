@@ -1,0 +1,6 @@
+export { default as About } from './About.vue'
+export { default as Gallery } from './Gallery.vue'
+export { default as Hero } from './Hero.vue'
+export { default as Play } from './Play.vue'
+export { default as Servers } from './Servers.vue'
+export { default as Enjoy } from './Enjoy.vue'

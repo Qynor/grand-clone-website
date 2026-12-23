@@ -1,0 +1,122 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: baseline;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    outline: 0;
+    -webkit-overflow-scrolling: touch;
+    -webkit-text-size-adjust: 100%;
+    -moz-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: inherit;
+    -webkit-tap-highlight-color: transparent
+}
+
+:root {
+    --Font: "Akrobat";
+    --White: #F1F1F1;
+    --Dark: #151617;
+    --Neutral: #F9F3DE;
+    --Neutral-lighten: rgba(249, 243, 222, 0.06);
+    --Firmcolor: #EE2759;
+    --Red: #FF4848;
+    --Yellow: #FFDE2A;
+    --Green: #97D44A;
+    --Ice: #3581DB;
+    --Grey: #6A6373
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: var(--Font);
+    color: #edebf4;
+}
+
+#__nuxt {
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1060px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 12px;
+    position: relative;
+}
+
+main {
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* BUTTON */
+
+.btn {
+    display: flex;
+    padding: 18px 24px;
+    gap: 10px;
+    cursor: pointer;
+    color: var(--White);
+    text-align: center;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 100%;
+    letter-spacing: .72px;
+    text-transform: uppercase;
+    border-radius: 16px;
+    background: #7c5bf1;
+    align-items: center;
+    justify-content: center;
+    transition: .2s;
+    white-space: nowrap;
+}
+
+.btn:hover {
+    background: linear-gradient(0deg,rgba(0,0,0,.2) 0,rgba(0,0,0,.2) 100%),#7c5bf1
+}
+
+.btn-outline {
+    padding: 16px 22px;
+    border: 2px solid var(--White);
+    background: transparent;
+    color: var(--White);
+}
+
+.btn-white.white {
+    background: var(--White);
+}
+
+.btn-white {
+    color: var(--Dark);
+    backdrop-filter: blur(12px);
+}
+
+.btn-outline:hover {
+    background: rgba(241,241,241,.12);
+}
+
+.btn-white:hover {
+    background: linear-gradient(0deg,rgba(255,255,255,.4) 0%,rgba(255,255,255,.4) 100%),var(--Yellow, #FFDE2A)
+}
