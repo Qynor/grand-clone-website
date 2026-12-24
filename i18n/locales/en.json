@@ -33,7 +33,8 @@
     "enjoy": {
         "TITLE": "That's all! Enjoy the game!",
         "TEXT1": "Choose your car after registration",
-        "TEXT2": "on the 3rd level"
+        "TEXT2": "on the 3rd level",
+        "BUTTON_TEXT": "choose a car"
     },
     "modal": {
         "INSTALL_TITLE": "Installing Fivem"
